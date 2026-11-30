@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/vergissberlin/railwayapp-opensearch/compare/railwayapp-opensearch-v0.2.2...railwayapp-opensearch-v0.2.3) (2026-11-30)
+
+
+### Chores
+
+* **deps:** update opensearchproject/opensearch docker tag to v3.10.1 ([#16](https://github.com/vergissberlin/railwayapp-opensearch/issues/16)) ([26ffb3c](https://github.com/vergissberlin/railwayapp-opensearch/commit/26ffb3c4f271d05710959754642d8965849e20de))
+
 ## [0.2.2](https://github.com/vergissberlin/railwayapp-opensearch/compare/railwayapp-opensearch-v0.2.1...railwayapp-opensearch-v0.2.2) (2026-10-28)
 
 
